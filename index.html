@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Netflix Clone</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="main-left-head">
+            <img class="netflix-logo" src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Logonetflix.png">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">TV Shows</a></li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">Games</a></li>
+                <li><a href="#">New & Popular</a></li>
+                <li><a href="#">My List</a></li>
+            </ul>
+        </div>
+
+        <div class="main-right-head">
+            <i class="fa fa-search"></i>
+            <i class="fa fa-bell"></i>
+            <i class="fa fa-user"></i>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <video autoplay muted loop playsinline>
+            <source src="strangerthings.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-overlay"></div>
+
+        <div class="main-hero">
+            <img src="Image_Result_For_Stranger_Things_Png_-_Stranger_Things_Title_PNG_Transparent_With_Clear_Background_ID_170769___TopPNG-removebg-preview.png"
+                style="width: 250px; height: 250px;">
+            <p>
+                When a young boy vanishes, a small town uncovers a mystery involving
+                secret experiments, terrifying supernatural forces and a strange little girl.
+            </p>
+
+            <div class="hero-btn">
+                <button id="play"><i class="fa fa-play"></i> Play</button>
+                <button id="more-info"><i class="fa fa-info-circle"></i> More Info</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="scroll-section">
+        <h1>New on Netflix</h1>
+        <div class="scroll-main-video">
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="scroll-section">
+        <h1>Trending Now</h1>
+        <div class="scroll-main-video">
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="scroll-section">
+        <h1>TV Shows</h1>
+        <div class="scroll-main-video">
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="scroll-section">
+        <h1>Movies</h1>
+        <div class="scroll-main-video">
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="scroll-section">
+        <h1>New & Popular</h1>
+        <div class="scroll-main-video">
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/9E2y5Q7WlCVNEhP5GiVTjhEhx1o.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+
+            <div class="video-scroll">
+                <div class="thumbnail">
+                    <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg">
+                    <video src="strangerthings.mp4" autoplay muted loop></video>
+                </div>
+                <div class="play-btns">
+                    <i class="fa fa-play-circle"></i>
+                    <i class="fa fa-plus-circle"></i>
+                    <i class="fa fa-thumbs-up"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
